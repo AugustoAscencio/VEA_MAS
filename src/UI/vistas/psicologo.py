@@ -25,8 +25,8 @@ from asyncio import run_coroutine_threadsafe
 import flet as ft
 
 # URL del webhook n8n (tu webhook)
-N8N_WEBHOOK_URL = "https://augustosecundario.app.n8n.cloud/webhook/7f04998d-f7df-4f4a-bc3e-2daddcac7666"
-N8N_WEBHOOK_URL_MISKITO = "https://augustosecundario.app.n8n.cloud/webhook/74c54f73-7ebb-46d1-9ea8-fd81e7d4f243"
+N8N_WEBHOOK_URL = "http://localhost:5678/webhook/30a60143-121c-40a5-b6bb-004b291af6b8"
+N8N_WEBHOOK_URL_MISKITO = "http://localhost:5678/webhook/01f90d56-6691-4dba-9f8c-556c96378704"
 
 APP_NAME = "VEA+ Asistencia Psicológica (Una clase)"
 # ---------- PALETA OSCURA (solo tonos azules, morados y claros para contraste) ----------

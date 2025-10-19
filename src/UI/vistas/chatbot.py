@@ -8,10 +8,10 @@ from ..tokens import Tokens
 from ..componentes import EspaciadorBarra, Rellenar
 from estado import Mensaje, MensajeMiskito
 
-N8N_WEBHOOK_URL = "https://augustosecundario.app.n8n.cloud/webhook/d689c13c-e591-45e1-886c-8fd2325991af"
+N8N_WEBHOOK_URL = "http://localhost:5678/webhook/30a60143-121c-40a5-b6bb-004b291af6b8"
 
 #La de abajo es para testear
-N8N_WEBHOOK_URL_MISKITO = "https://augustosecundario.app.n8n.cloud/webhook/bacdd82a-9b9a-4543-a27c-c5783b683163"
+N8N_WEBHOOK_URL_MISKITO = "http://localhost:5678/webhook/01f90d56-6691-4dba-9f8c-556c96378704"
 # ===== Bucle asincrónico en segundo plano =====
 loop = asyncio.new_event_loop()
 def start_loop(lp: asyncio.AbstractEventLoop):
@@ -121,7 +121,7 @@ class ChatVer:
         self.show_typing(True)
         reply_text = ""
         try:
-            async with httpx.AsyncClient(timeout=20) as client:
+            async with httpx.AsyncClient(timeout=50) as client:
                 resp = await client.post(
                     N8N_WEBHOOK_URL,
                     json={"usuario": "augusto", "chatInput": text},
@@ -305,7 +305,7 @@ class ChatVerMiskito:
         self.show_typing(True)
         reply_text = ""
         try:
-            async with httpx.AsyncClient(timeout=20) as client:
+            async with httpx.AsyncClient(timeout=50) as client:
                 resp = await client.post(
                     N8N_WEBHOOK_URL_MISKITO,
                     json={"usuario": "augusto", "chatInput": text},
